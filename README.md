@@ -14,7 +14,7 @@ protocolos, servidores y lo que pasa entre el código y la máquina.
 | [**Puente**](https://github.com/Paulospec/puente) | El celular Android en la laptop: pantalla, archivos, portapapeles y sincronización por ADB | C# · .NET · Win32 |
 | [**Hotel**](https://github.com/Paulospec/hotel_proyect) | Sistema web de gestión hotelera con reservas y panel de administración (proyecto en equipo) | PHP · MySQL |
 | **BitCheck** *(privado)* | Diario de trading y gestión de riesgo, desplegado 24/7 en mi propio servidor con CI/CD | Rust · React · SQLite · Docker |
-| **SICP** *(pasantía)* | Sistema de control de personal para una institución pública | PHP · CodeIgniter 4 · PostgreSQL |
+| **SICP** *(pasantía)* | Sistema de control de personal para el Registro Internacional de Buques de Bolivia | PHP · CodeIgniter 4 · PostgreSQL |
 
 ## Herramientas
 
